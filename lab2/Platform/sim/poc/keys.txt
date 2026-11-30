@@ -1,0 +1,19 @@
+# Lab 2 boot keys for the randomized BTB (provided by the TAs).
+# run_keys.sh passes each one to the core as +btb_key=<hex>. One key per line; # starts a comment.
+# The first 16 of the 64 keys the TAs use, to keep the run short.
+0
+deadbeef
+12345678
+ffffffff
+2265b1f5
+91b7584a
+d8f16adf
+cd613e30
+c386bbc4
+1027c4d1
+414c343c
+1e2feb89
+7ed4d57b
+c2ce6f44
+7311d8a3
+78e51061

@@ -1,0 +1,13 @@
+# Run from this folder: the same command on macOS and Linux, and on Windows in a WSL 2 (Ubuntu)
+# terminal with Docker Desktop's WSL integration on (see Lab 0, "Setting Up Environment").
+services:
+  # RTL simulation with iverilog (no FPGA board). Use the Makefile in this folder:
+  #   make poc [DEFENSE=flush|asid]     Lab 1 tests (no DEFENSE = the original core)
+  #   make perf DEFENSE=flush|asid      Lab 1 defense cost
+  sim:
+    build: .
+    image: soc-build
+    volumes:
+      - .:/work
+    working_dir: /work/Platform
+    command: bash sim/poc/run_poc.sh

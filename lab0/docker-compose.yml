@@ -1,0 +1,13 @@
+# Run from this folder: the same command on macOS and Linux, and on Windows in a WSL 2 (Ubuntu)
+# terminal with Docker Desktop's WSL integration on (see Lab 0, "Setting Up Environment").
+services:
+  # RTL simulation with iverilog (no FPGA board).
+  #   docker compose run --rm sim                        (runs sim/programs/alu.hex)
+  #   docker compose run --rm sim make sim-run PROG=sim/programs/<your>.hex
+  sim:
+    build: .
+    image: soc-build
+    volumes:
+      - .:/work
+    working_dir: /work/Platform
+    command: make sim-run PROG=sim/programs/alu.hex

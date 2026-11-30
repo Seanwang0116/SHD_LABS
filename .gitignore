@@ -1,0 +1,11 @@
+# TA answer keys - kept local only
+solutions/
+
+# LaTeX handout sources - kept local only
+lab*_latex/
+
+# Editor settings
+.vscode/
+
+# Poster - kept local only
+poster/

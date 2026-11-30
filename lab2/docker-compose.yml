@@ -1,0 +1,14 @@
+# Run from this folder: the same command on macOS and Linux, and on Windows in a WSL 2 (Ubuntu)
+# terminal with Docker Desktop's WSL integration on (see Lab 0, "Setting Up Environment").
+services:
+  # Lab 2 BTB tests in RTL simulation (iverilog, no FPGA board). Use the Makefile in this folder:
+  #   make poc [DEFENSE=csr|tag|random]   Lab 2 tests (no DEFENSE = the original core)
+  #   make keys                           the random defense with 16 keys
+  #   make perf DEFENSE=csr|tag|random    Lab 2 defense cost
+  sim:
+    build: .
+    image: soc-build
+    volumes:
+      - .:/work
+    working_dir: /work/Platform
+    command: bash sim/poc/run_poc.sh

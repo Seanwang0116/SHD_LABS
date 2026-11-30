@@ -1,0 +1,2 @@
+# The Dockerfile copies nothing from this folder; skip sending it to Docker.
+*

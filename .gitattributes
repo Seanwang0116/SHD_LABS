@@ -1,0 +1,6 @@
+# Keep LF in checkouts (scripts run inside Linux Docker)
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+*.pptx binary
+*.gz binary

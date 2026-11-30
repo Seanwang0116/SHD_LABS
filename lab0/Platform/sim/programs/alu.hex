@@ -1,0 +1,31 @@
+// alu.hex -- program image loaded by sim/tb_prog.v ($readmemh).
+// Sanity check: a0 (x10) = 1+2+...+10 = 55 (0x37), then spin.
+//
+// "@<n>" moves the load address to word n, i.e. address 0x60000000 + 4*n.
+// Each line after it is the next 32-bit word (4 bytes later).
+// Text after "//" is a comment: the address and the instruction.
+
+@0
+00000513    // 60000000  addi a0,zero,0    # a0 = 0
+00100293    // 60000004  addi t0,zero,1    # t0 = 1
+00550533    // 60000008  add  a0,a0,t0     # a0 += t0
+00128293    // 6000000c  addi t0,t0,1      # t0++
+00550533    // 60000010  add  a0,a0,t0     # a0 += t0
+00128293    // 60000014  addi t0,t0,1      # t0++
+00550533    // 60000018  add  a0,a0,t0     # a0 += t0
+00128293    // 6000001c  addi t0,t0,1      # t0++
+00550533    // 60000020  add  a0,a0,t0     # a0 += t0
+00128293    // 60000024  addi t0,t0,1      # t0++
+00550533    // 60000028  add  a0,a0,t0     # a0 += t0
+00128293    // 6000002c  addi t0,t0,1      # t0++
+00550533    // 60000030  add  a0,a0,t0     # a0 += t0
+00128293    // 60000034  addi t0,t0,1      # t0++
+00550533    // 60000038  add  a0,a0,t0     # a0 += t0
+00128293    // 6000003c  addi t0,t0,1      # t0++
+00550533    // 60000040  add  a0,a0,t0     # a0 += t0
+00128293    // 60000044  addi t0,t0,1      # t0++
+00550533    // 60000048  add  a0,a0,t0     # a0 += t0
+00128293    // 6000004c  addi t0,t0,1      # t0++
+00550533    // 60000050  add  a0,a0,t0     # a0 += t0
+00128293    // 60000054  addi t0,t0,1      # t0++
+0000006f    // 60000058  j    .            # spin: end of program
